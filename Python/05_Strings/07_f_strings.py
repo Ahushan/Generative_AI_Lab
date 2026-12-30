@@ -1,0 +1,8 @@
+"""
+Topic: F-strings, expressions, conversions, and formatting.
+
+Learning file: add explanations, syntax, examples, edge cases, and practice here.
+"""
+
+
+# TODO: Work through this concept with practical examples.
